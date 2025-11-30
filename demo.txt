@@ -1,0 +1,35 @@
+MiniRedis 演示命令
+
+支持的命令：
+1. SET key value [EX seconds] - 设置键值对，可选过期时间
+2. GET key - 获取键对应的值
+3. DEL key - 删除键
+4. HSET hash field value - 设置哈希表字段值
+5. HGET hash field - 获取哈希表字段值
+6. LPUSH list value - 向左插入列表元素
+7. LRANGE list 0 -1 - 获取列表所有元素
+
+HTTP接口测试示例（使用curl）：
+
+1. 设置键值对：
+curl "http://localhost:8080/cmd?cmd=SET%20name%20John"
+
+2. 获取键值：
+curl "http://localhost:8080/cmd?cmd=GET%20name"
+
+3. 设置哈希表：
+curl "http://localhost:8080/cmd?cmd=HSET%20user%20age%2025"
+
+4. 获取哈希表字段：
+curl "http://localhost:8080/cmd?cmd=HGET%20user%20age"
+
+5. 插入列表元素：
+curl "http://localhost:8080/cmd?cmd=LPUSH%20numbers%201"
+curl "http://localhost:8080/cmd?cmd=LPUSH%20numbers%202"
+curl "http://localhost:8080/cmd?cmd=LPUSH%20numbers%203"
+
+6. 获取列表所有元素：
+curl "http://localhost:8080/cmd?cmd=LRANGE%20numbers%200%20-1"
+
+7. 删除键：
+curl "http://localhost:8080/cmd?cmd=DEL%20name"

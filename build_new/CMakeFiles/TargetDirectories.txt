@@ -1,0 +1,4 @@
+F:/A_Conding/4/03/c_trae_03/build_new/CMakeFiles/miniredis.dir
+F:/A_Conding/4/03/c_trae_03/build_new/CMakeFiles/test_miniredis.dir
+F:/A_Conding/4/03/c_trae_03/build_new/CMakeFiles/edit_cache.dir
+F:/A_Conding/4/03/c_trae_03/build_new/CMakeFiles/rebuild_cache.dir
