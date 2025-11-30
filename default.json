@@ -1,0 +1,17 @@
+{
+  "server": {
+    "port": 8080,
+    "host": "localhost",
+    "debug": false,
+    "timeout": 30.0,
+    "allowed_ips": [
+      "127.0.0.1",
+      "::1"
+    ]
+  },
+  "app": {
+    "name": "MyApp",
+    "version": "1.0.0",
+    "numbers": [1, 2, 3, 4, 5]
+  }
+}
