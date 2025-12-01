@@ -1,0 +1,55 @@
+{
+  "root": {
+    "name": "DoorLock",
+    "entry": "entryDoorLock",
+    "exit": "exitDoorLock",
+    "children": [
+      {
+        "name": "Locked",
+        "entry": "entryLocked",
+        "exit": "exitLocked",
+        "transitions": [
+          {
+            "event": "unlock",
+            "target": "Unlocked"
+          }
+        ]
+      },
+      {
+        "name": "Unlocked",
+        "entry": "entryUnlocked",
+        "exit": "exitUnlocked",
+        "history": "deep",
+        "children": [
+          {
+            "name": "Closed",
+            "entry": "entryClosed",
+            "exit": "exitClosed",
+            "transitions": [
+              {
+                "event": "open",
+                "target": "Open"
+              },
+              {
+                "event": "lock",
+                "target": "Locked"
+              }
+            ]
+          },
+          {
+            "name": "Open",
+            "entry": "entryOpen",
+            "exit": "exitOpen",
+            "transitions": [
+              {
+                "event": "close",
+                "target": "Closed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "initialState": "Locked"
+}
