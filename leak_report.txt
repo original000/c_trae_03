@@ -1,0 +1,407 @@
+Memory Leak Report
+==================
+Total leaked memory: 5200 bytes
+Number of leaked blocks: 100
+
+Leaked blocks:
+==============
+Pointer: 0xaa250
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xab220
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xab090
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1cc0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1630
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa18d0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1680
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xaa800
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1710
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa19b0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1590
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xaa100
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa15a0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x2582f00
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1580
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xab320
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1a20
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1730
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2581e60
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1440
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xab1e0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1670
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x25823e0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x2581dd0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa16a0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1650
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x2582230
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1b00
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2582f20
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa15c0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1a90
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa17a0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2582020
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x2582190
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xaa5d0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2581e80
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xaa2c0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2582f90
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa15b0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x2582320
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa15e0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1810
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2582140
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xab1a0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa16c0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x2582430
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa16f0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x25820a0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x2582660
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x25824d0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1da0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2582280
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xaacd0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2582570
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x25825c0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa14b0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2582e90
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa15f0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xaa720
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xab390
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1b70
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1be0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2582fb0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa15d0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1610
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1250
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xaa790
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1d30
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1570
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xab310
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x25820d0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1fd0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa16e0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1c50
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1e10
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa16d0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0x2581f80
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1e80
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2582400
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1690
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1ef0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1620
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1f60
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0x2582370
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1600
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xaa170
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1940
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xaaf00
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa1660
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1700
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xaa480
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xaac60
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xab280
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xaa9c0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xab1c0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xa1640
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xaab80
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xaa560
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
+Pointer: 0xa16b0
+Size: 4 bytes
+Location: mainFinal3.cpp:7
+
+Pointer: 0xaabf0
+Size: 100 bytes
+Location: mainFinal3.cpp:8
+
